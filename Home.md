@@ -4,4 +4,5 @@ Non-negative matrix factorization is the process of decomposing a two dimensiona
 
 ##The problem
 ![alt text](http://neurofinder.codeneuro.org/components/assets/movie.gif)
+![alt text](http://neurofinder.codeneuro.org/components/assets/zooming.gif)
 
