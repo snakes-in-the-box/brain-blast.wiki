@@ -8,5 +8,5 @@ Calcium imaging is a technique for identifying neurons. As calcium is inject the
 ![alt text](http://neurofinder.codeneuro.org/components/assets/zooming.gif)
 
 ##Our approach
-We used a library know as Thunder. This is library is a tool set designed specifically for this domain of problems and is an excellent option for our processing of the neurofinder data set. Thunder has a package containing a variety of matrix factorization algorithms, which we used for our non-negative matrix factorization of our data. Then we did other things too.
+We used a library know as Thunder. This is library is a tool set designed specifically for this domain of problems and is an excellent option for our processing of the neurofinder data set. Thunder has a package containing a variety of matrix factorization algorithms, which we used for our non-negative matrix factorization of our data. Using Thunder along side Spark, which thunder supports, we were able to distribute the NMF process among each from of the neuron data in order to receive our feature matrices from the training data, then used the resulting matrices for identifying neurons in the testing data.
 
